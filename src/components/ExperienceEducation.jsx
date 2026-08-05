@@ -35,7 +35,19 @@ export default function ExperienceEducation() {
                   <p className="font-display text-xs text-emerald mb-1">{item.period}</p>
                   <h4 className="text-ink font-semibold">{item.role}</h4>
                   <p className="text-sm text-muted">
-                    {item.place} &middot; {item.location}
+                    {item.url ? (
+                      <a
+                        href={item.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-cyan hover:underline"
+                      >
+                        {item.place}
+                      </a>
+                    ) : (
+                      item.place
+                    )}{' '}
+                    &middot; {item.location}
                   </p>
                 </div>
               </li>

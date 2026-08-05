@@ -10,7 +10,7 @@ import ProcessSteps from '../components/ProcessSteps.jsx'
 import ProjectCard from '../components/ProjectCard.jsx'
 import ProjectModal from '../components/ProjectModal.jsx'
 import { useState } from 'react'
-import { profile, contact, stats, skills, services, projects } from '../data/content.js'
+import { profile, contact, stats, skills, services, projects, venture } from '../data/content.js'
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
@@ -33,6 +33,14 @@ export default function Home() {
             Hi, I'm <span className="text-gradient">{profile.name}</span>
           </h1>
           <p className="font-display text-cyan mt-3 text-lg">{profile.role}</p>
+          <a
+            href={venture.url}
+            target="_blank"
+            rel="noreferrer"
+            className="font-display inline-flex items-center gap-2 mt-3 text-sm text-emerald hover:underline"
+          >
+            {venture.title} @ {venture.company} <HiArrowRight className="rotate-[-45deg]" />
+          </a>
           <p className="mt-6 text-muted leading-relaxed max-w-lg">{profile.tagline}</p>
 
           <div className="mt-8 flex flex-wrap gap-3">

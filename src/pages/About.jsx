@@ -1,9 +1,9 @@
-import { HiOutlineMail, HiOutlinePhone, HiOutlineLocationMarker } from 'react-icons/hi'
+import { HiOutlineMail, HiOutlinePhone, HiOutlineLocationMarker, HiArrowRight } from 'react-icons/hi'
 import SectionHeading from '../components/SectionHeading.jsx'
 import StatTile from '../components/StatTile.jsx'
 import SkillBar from '../components/SkillBar.jsx'
 import ExperienceEducation from '../components/ExperienceEducation.jsx'
-import { profile, contact, stats, skills } from '../data/content.js'
+import { profile, contact, stats, skills, venture } from '../data/content.js'
 
 export default function About() {
   return (
@@ -21,6 +21,14 @@ export default function About() {
         <div>
           <h2 className="font-display text-2xl font-bold text-ink">{profile.name}</h2>
           <p className="font-display text-cyan mt-1">{profile.role}</p>
+          <a
+            href={venture.url}
+            target="_blank"
+            rel="noreferrer"
+            className="font-display inline-flex items-center gap-2 mt-2 text-sm text-emerald hover:underline"
+          >
+            {venture.title} @ {venture.company} <HiArrowRight className="rotate-[-45deg]" />
+          </a>
           <p className="mt-5 text-muted leading-relaxed">{profile.bioLong}</p>
 
           <ul className="mt-6 flex flex-col gap-3 text-sm text-muted">

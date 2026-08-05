@@ -6,9 +6,16 @@ export const profile = {
   bioShort:
     "For Henry, the world of programming and web development is a constant source of inspiration and motivation. He's always looking for new challenges and opportunities to grow, and is excited to see where his passion for coding and web development will take him next.",
   bioLong:
-    "As a passionate web developer, I've turned my curiosity into a career. Thanks to my parents, Mr. and Mrs. Tarman, I've grown through various projects, loving every step of bringing websites to life.",
+    "As a passionate web developer, I've turned my curiosity into a career. Thanks to my parents, Mr. and Mrs. Tarman, I've grown through various projects, loving every step of bringing websites to life. I'm also the CEO of Netpluse.shop, a platform for digital products in Ghana.",
   location: 'Nakpanduri (Kpemale), Ghana',
   photo: '/img/pic2.jpg',
+}
+
+export const venture = {
+  title: 'CEO & Founder',
+  company: 'Netpluse.shop',
+  url: 'https://netpluse.shop/',
+  description: 'A platform for digital products in Ghana.',
 }
 
 export const contact = {
@@ -19,7 +26,7 @@ export const contact = {
 
 export const stats = [
   { label: 'Years shipping web projects', value: '3+' },
-  { label: 'Roles held since 2023', value: '3' },
+  { label: 'Roles held since 2023', value: '4' },
   { label: 'Core tools & languages', value: '5+' },
 ]
 
@@ -32,6 +39,13 @@ export const skills = [
 ]
 
 export const experience = [
+  {
+    period: 'Present',
+    role: 'CEO & Founder',
+    place: 'Netpluse.shop',
+    location: 'Ghana',
+    url: 'https://netpluse.shop/',
+  },
   {
     period: 'March 2023 — Present',
     role: 'Senior Web Developer',
